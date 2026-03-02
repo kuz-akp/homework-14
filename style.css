@@ -1,0 +1,22 @@
+h1 {
+  color: rgb(40, 40, 193);
+}
+h2 {
+  color: rgb(40, 40, 193);
+}
+header {
+  background-image: linear-gradient(
+    rgb(0, 242, 255),
+    rgb(162, 246, 254),
+    rgb(251, 251, 255)
+  );
+  margin-bottom: 20px;
+}
+footer {
+  background-image: linear-gradient(
+    rgb(251, 251, 255),
+    rgb(162, 246, 254),
+    rgb(0, 242, 255)
+  );
+  margin-top: 20px;
+}
