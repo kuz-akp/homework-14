@@ -1,0 +1,20 @@
+.about {
+  max-width: 405px;
+  padding-left: 10px;
+  padding-top: 10px;
+  padding-right: 0;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 10px;
+
+  &__text {
+    text-align: justify;
+  }
+  &__image {
+    background-color: #fee109;
+    padding: 10px;
+    justify-content: center;
+    align-content: center;
+  }
+}

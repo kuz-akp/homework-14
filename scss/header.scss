@@ -1,0 +1,22 @@
+.header {
+  background-color: #fee109;
+  max-width: 390px;
+  padding: 10px;
+
+  justify-content: center;
+  &__child {
+    background-image: url(../img/Rectangle\ 3.png);
+    background-repeat: none;
+    background-size: cover;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 0;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  &__title {
+    max-width: 300px;
+  }
+}
